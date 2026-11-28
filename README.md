@@ -36,7 +36,6 @@
 |---|---|
 | 123 云盘 | <https://1816549061.share.123pan.cn/123pan/Fg36Vv-D7ldh> |
 | 夸克网盘 | <https://pan.quark.cn/s/2ef4b7542543> |
-| GitHub Release | <https://github.com/God-ATian/ATiLink/releases/latest> |
 
 安装：运行安装包 → 装完点桌面图标 → 启动动画过后就是主界面。不用配环境、不用装 Python。
 
