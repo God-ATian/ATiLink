@@ -2,9 +2,9 @@
 
 **装在自己电脑里的 AI 聊天客户端** —— 不依赖 QQ、不经过任何机器人框架，人格、记忆、语音、表情包全在本机。
 
-![version](https://img.shields.io/badge/version-v1.0.0_(build_1.0.32)-ff7a18)
+![version](https://img.shields.io/badge/version-v1.0.34-ff7a18)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078d4)
-![size](https://img.shields.io/badge/installer-744%20MB-6b7280)
+![size](https://img.shields.io/badge/installer-710%20MB-6b7280)
 ![price](https://img.shields.io/badge/price-免费_(可选赞助)-3ddc97)
 
 > 由 **阿田** 与 **阿奈** 合作制作的独立 AI 聊天软件。
@@ -23,9 +23,9 @@
 
 | | |
 |---|---|
-| 版本 | v1.0.0（build 1.0.32） |
+| 版本 | v1.0.34 |
 | 平台 | Windows 10 / 11（64 位） |
-| 安装包 | 744 MB，自带运行时与表情包，**不需要装 Python 或任何依赖** |
+| 安装包 | 710 MB，自带运行时与表情包，**不需要装 Python 或任何依赖** |
 | 模型 | 需要自备 API Key（12 家服务商任选，或填任意 OpenAI 兼容接口） |
 
 ---
@@ -36,6 +36,7 @@
 |---|---|
 | 123 云盘 | <https://1816549061.share.123pan.cn/123pan/Fg36Vv-D7ldh> |
 | 夸克网盘 | <https://pan.quark.cn/s/2ef4b7542543> |
+| GitHub Release | <https://github.com/God-ATian/ATiLink/releases/latest> |
 
 安装：运行安装包 → 装完点桌面图标 → 启动动画过后就是主界面。不用配环境、不用装 Python。
 
@@ -176,7 +177,7 @@
 目前只发布 Windows 版本。
 
 **为什么安装包这么大？**
-744 MB 里包含便携 Python 运行时、605 张内置表情、SnowLuma 全套面板。代价是一次性下载，换来的是装完就能用、不用配环境。
+710 MB 里包含便携 Python 运行时、605 张内置表情、SnowLuma 全套面板。代价是一次性下载，换来的是装完就能用、不用配环境。
 
 **能多开吗？**
 默认单实例（固定端口）。要并行跑多个，需要改端口后另开一份安装目录。
