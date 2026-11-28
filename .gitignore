@@ -1,0 +1,26 @@
+# 不要提交运时与本地数据
+runtime/
+state/
+logs/
+keys/
+snowluma/
+rvc/
+stickers/
+tools/
+*.exe
+*.dll
+*.pyd
+*.zip
+*.7z
+nohup.out
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log

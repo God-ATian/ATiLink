@@ -1,0 +1,43 @@
+ATi Link 软件许可协议（专有软件）
+
+Copyright (c) 2026 阿田 & 阿奈. 保留所有权利。
+
+一、允许
+
+1. 免费下载、安装、使用本软件（含个人与商业环境）。
+2. 在未经修改的前提下，转载安装包原件或分享本仓库/网盘链接。
+3. 在文章、视频中介绍、评测本软件，可使用官方截图。
+
+二、禁止
+
+1. 对本软件进行反向工程、反编译、反汇编，或试图提取、重建源码。
+2. 修改、去除、隐藏软件内的作者标识、版权声明、赞助入口。
+3. 二次打包、改名、加壳后以本软件名义或任何其他名义分发。
+4. 出售本软件或其安装包，或将其作为付费产品/服务的一部分提供。
+5. 使用本软件从事违反所在地法律法规的活动。
+
+三、第三方组件
+
+本软件包含或依赖若干第三方开源组件与在线服务（如 pywebview、SnowLuma、
+AstrBot 插件、BreezeBlue 在线音色等），它们分别遵循各自的许可与服务条款。
+本协议不改变这些第三方条款。
+
+四、免责
+
+本软件按「现状」提供，不附带任何明示或暗示的担保。因使用或无法使用本软件
+造成的任何直接或间接损失（包括但不限于数据丢失、API 费用超出预期、账号被
+滥用、业务中断），作者不承担责任。请在升级或迁移前自行备份 `state\` 目录。
+
+五、协议变更
+
+作者保留在未来版本中调整本协议的权利；新版本发布时以随附文本为准。
+
+---
+
+ATi Link Proprietary License (English summary)
+
+You may download, install and use ATi Link free of charge, and redistribute the
+unmodified installer or a link to this repository. You may not reverse engineer,
+decompile, repackage, rebrand, resell the software, or remove the author
+attribution. Third-party components remain under their own licenses. The
+software is provided "as is", without warranty of any kind.
