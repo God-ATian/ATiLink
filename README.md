@@ -8,12 +8,13 @@
 
 ## 下载
 
-| 网盘 | 链接 |
+| 下载渠道 | 链接 |
 | --- | --- |
 | 夸克网盘 | https://pan.quark.cn/s/2ef4b7542543 |
 | 123 云盘 | https://1816549061.share.123pan.cn/123pan/Fg36Vv-D7ldh |
+| GitHub Releases | https://github.com/God-ATian/ATiLink/releases/latest |
 
-自带便携 Python 运行时、ffmpeg、607 张表情包与 SnowLuma 2.4.2，双击安装，不用另外配环境。
+三个渠道提供同一个安装包；GitHub Releases 适合网盘限速时备用。自带便携 Python 运行时、ffmpeg、607 张表情包与 SnowLuma 2.4.2，双击安装，不用另外配环境。
 
 ## 它到底能做什么
 
